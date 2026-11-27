@@ -2,81 +2,52 @@
   <img src="./docs/assets/aeon-social-preview.jpg" width="640" alt="Aeon loading screen with manhwa covers">
 </p>
 
-<p align="center"><strong>Discover Manhwa Through Focused Feeds</strong><br>Use Fan Rank to see which series stand out and decide what to read next.</p>
+<h1 align="center">Aeon</h1>
 
-<p align="center"><strong>V2 Preview</strong><br><a href="https://zerodox9000-eng.github.io/aeon-v2/">Open Aeon V2 Preview</a></p>
-
-<p align="center">
-  <a href="https://zerodox9000-eng.github.io/Manhwa_pwa/"><img src="https://img.shields.io/badge/Open%20App-00a9bd?style=flat-square" alt="Open app"></a>
-  <a href="https://github.com/zerodox9000-eng/Manhwa_pwa"><img src="https://img.shields.io/badge/Source-20232a?style=flat-square&logo=github&logoColor=white" alt="Source code"></a>
-  <a href="https://www.reddit.com/u/ZERO_DOX/"><img src="https://img.shields.io/badge/Creator-ZERO__DOX-20232a?style=flat-square&logo=reddit&logoColor=white" alt="Creator profile"></a>
-</p>
-
-<p align="center"><strong>App link:</strong> <a href="https://zerodox9000-eng.github.io/Manhwa_pwa/">https://zerodox9000-eng.github.io/Manhwa_pwa/</a></p>
+<p align="center">Discover manhwa through curated feeds, reader rankings, and recent series updates.</p>
 
 <p align="center">
-  <img src="./docs/assets/aeon-home-discover-top-1.jpg" width="360" alt="Aeon Home showing the Discover Top 1% feed">
+  <a href="https://zerodox9000-eng.github.io/aeon-v2/"><img src="https://img.shields.io/badge/Open%20V2%20Preview-00a9bd?style=flat-square" alt="Open V2 Preview"></a>
+  <a href="https://github.com/zerodox9000-eng/aeon-v2"><img src="https://img.shields.io/badge/V2%20Source-20232a?style=flat-square&amp;logo=github&amp;logoColor=white" alt="V2 Source"></a>
+  <a href="https://www.reddit.com/u/ZERO_DOX/"><img src="https://img.shields.io/badge/Creator-ZERO__DOX-20232a?style=flat-square&amp;logo=reddit&amp;logoColor=white" alt="Creator profile"></a>
 </p>
 
-<p align="center">Browse rule-based feeds, personal collections, and title details from one local catalogue.</p>
+<p align="center"><a href="https://zerodox9000-eng.github.io/aeon-v2/"><strong>Open Aeon V2 Preview</strong></a> · <a href="https://zerodox9000-eng.github.io/Manhwa_pwa/">Open Aeon V1</a></p>
 
 ## About
 
-Aeon organizes a large manhwa catalogue into feeds that can be browsed and customized. It supports rule-based discovery, fixed personal collections, title and creator search, detailed title pages, and portable JSON backups. No account is required.
+Aeon helps you find popular hits and overlooked series. Browse curated feeds, search for a series, or turn on **Official EN only** to narrow discovery to titles with an official English release.
 
-## Features
+- **Home** brings together curated picks and trending series. Use **Customize** to rearrange sections or choose from Showcase, Detail View, Feed View, and Feed List layouts.
+- **Explore** lets you browse Trending, Discover, and Rising across popularity bands from Top 1% to Deep Cut. Open a feed to search within it and switch between two- and three-column grids.
+- **Updates** separates publication status changes, popularity milestones, and chapter changes.
+- **Title details** show creator credits, publication details, tags, fan response, and official reading links when available. Tap the cover to open it full-screen and save it with an optional title overlay.
+- **Library** holds saved series and custom feeds. Use **Settings → Backup & Help** to export or import feeds and layouts.
 
-- Swipe between feeds while retaining each feed's position.
-- Create rule-based feeds with tags, dates, status, chapters, audience ranges, and layered sorting.
-- Build fixed collections in MY LIST and arrange their titles manually or automatically.
-- Organize feeds into reorderable segments and choose which segments appear on Home.
-- Search primary titles, aliases, word fragments in any order, and creator names.
-- Search within a feed while preserving each title's original feed rank.
-- Follow recent popularity milestones, status changes, and chapter updates.
-- View synopses, creators, publication details, chapters, tags, audience statistics, and source links.
-- Share individual feeds by link or JSON, merge imported feeds and segments, and export full backups.
+## V2 screenshots
 
-## LIST and MY LIST
+| Home | Explore | Updates |
+| :---: | :---: | :---: |
+| <img src="./docs/assets/aeon-v2-home.webp" width="225" alt="Home with the Top Fan Picks Showcase"> | <img src="./docs/assets/aeon-v2-explore.webp" width="225" alt="Explore with Discover by Popularity"> | <img src="./docs/assets/aeon-v2-updates.webp" width="225" alt="Status changes in Updates"> |
 
-**LIST** contains dynamic feeds. Their membership updates from saved rules as the catalogue changes.
+| Ranked feed | Series details | Cover viewer |
+| :---: | :---: | :---: |
+| <img src="./docs/assets/aeon-v2-feed.webp" width="225" alt="Underground ranked feed in a three-column grid"> | <img src="./docs/assets/aeon-v2-details.webp" width="225" alt="The Stellar Swordmaster details, fan response and reading links"> | <img src="./docs/assets/aeon-v2-cover.webp" width="225" alt="Full-screen cover preview with Include title and Save"> |
 
-**MY LIST** contains fixed collections. Titles remain in the collection until they are manually added or removed. Display filters and sorting do not change membership.
+<details>
+<summary>App settings</summary>
 
-Both libraries use segments for ordering and Home visibility.
+<img src="./docs/assets/aeon-v2-settings.webp" width="300" alt="Appearance, installation and backup settings">
 
-## Updates
+</details>
 
-Updates records recent catalogue changes in three views:
+## Data and settings
 
-- **Popularity Milestones** shows titles that have reached Deep Cut, Underground, Upcoming, Mainstream, or Top 1%.
-- **Status Changes** shows moves between Releasing, Hiatus, and Completed.
-- **Chapter Updates** shows recent chapter-count increases.
+The catalogue is cached on your device for browsing after the first load. Aeon checks for newer catalogue data in the background when online. Feeds, layouts, and settings are stored locally. On supported browsers, you can install Aeon from **Settings → Install app**.
 
-Tap a card to open its title details. Hold a card to select the title for MY LIST. Double-tap the Updates header to search the page by title.
+**Fan response** uses AniList favourites relative to popularity, with a confidence adjustment for audience size. Open **Why this?** on a title for context, or go to **Settings → Backup & Help → Learn metrics and data** for the V2 guide.
 
-<p align="center"><img src="./docs/assets/aeon-updates-popularity.jpg" width="320" alt="Aeon popularity milestones"><br>Popularity Milestones</p>
-
-<p align="center"><img src="./docs/assets/aeon-updates-status.jpg" width="320" alt="Aeon status changes"><br>Status Changes</p>
-
-<p align="center"><img src="./docs/assets/aeon-updates-chapters.jpg" width="320" alt="Aeon chapter updates"><br>Chapter Updates</p>
-
-## Screenshots
-
-<p align="center"><img src="./docs/assets/aeon-library.jpg" width="360" alt="Aeon feed library"><br>Feeds</p>
-
-<p align="center"><img src="./docs/assets/aeon-search.jpg" width="360" alt="Aeon catalogue search"><br>Search</p>
-
-<p align="center"><img src="./docs/assets/aeon-details.jpg" width="300" alt="Aeon title details"><br>Title details</p>
-
-<p align="center"><img src="./docs/assets/aeon-settings-2026-09.jpg" width="360" alt="Aeon settings"><br>Settings</p>
-
-## Fan Rank
-
-Fan Rank compares favourites with popularity, adjusts for confidence at different audience sizes, and ranks the result as a percentile across AniList-mapped manhwa with the required statistics. It provides engagement context rather than another measure of raw popularity.
-
-## Local data
-
-Feeds, MY LIST collections, segments, display settings, and the last app position are stored in the browser. Sensitive catalogue areas remain hidden until enabled in Settings. A JSON backup can move or restore the complete setup.
+The GitHub wiki documents Aeon V1. [V1 wiki](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki)
 
 ## Data sources
 
@@ -87,16 +58,14 @@ Feeds, MY LIST collections, segments, display settings, and the last app positio
   <a href="https://www.anime-planet.com/"><img src="https://img.shields.io/badge/Anime--Planet-e11d48?style=flat-square" alt="Anime-Planet"></a>
 </p>
 
-MangaBaka supplies the main catalogue, covers, publication details, links, and tag hierarchy. AniList supplies audience statistics for mapped titles. MangaUpdates and Anime-Planet are linked when available.
-
-Aeon is independent and is not affiliated with these services or with the publishers and creators represented in the catalogue.
+MangaBaka supplies the core catalogue, covers, publication details, links, and tag hierarchy. AniList supplies audience statistics for matched titles. MangaUpdates and Anime-Planet are linked when available. Aeon is independent of these services and of the publishers and creators in the catalogue.
 
 ## Project
 
-Aeon is an open-source project created and maintained by [ZERO_DOX](https://www.reddit.com/u/ZERO_DOX/). Its catalogue and daily data pipeline are maintained in [`zerodox9000-eng/manhwa_db`](https://github.com/zerodox9000-eng/manhwa_db).
+Aeon is an open-source project created and maintained by ZERO_DOX. [Creator profile](https://www.reddit.com/u/ZERO_DOX/)
 
-Contributor guidance is available in [AGENTS.md](./AGENTS.md), with a concise frontend handoff in [docs/frontend-agent-notes.md](./docs/frontend-agent-notes.md).
+[V2 frontend source](https://github.com/zerodox9000-eng/aeon-v2) · [Catalogue and daily data pipeline](https://github.com/zerodox9000-eng/manhwa_db) · [V1 contributor instructions](./AGENTS.md)
 
 ## License
 
-Aeon is available under the [MIT License](./LICENSE).
+Available under the [MIT License](./LICENSE).
