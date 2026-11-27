@@ -14,6 +14,8 @@
 
 <p align="center"><a href="https://zerodox9000-eng.github.io/aeon-v2/"><strong>Open Aeon V2 Preview</strong></a> · <a href="https://zerodox9000-eng.github.io/Manhwa_pwa/">Open Aeon V1</a></p>
 
+<p align="center"><img src="./docs/assets/aeon-v2-home.webp" width="360" alt="Home with the Top Fan Picks Showcase"></p>
+
 ## About
 
 Aeon helps you find popular hits and overlooked series. Browse curated feeds, search for a series, or turn on **Official EN only** to narrow discovery to titles with an official English release.
@@ -26,20 +28,17 @@ Aeon helps you find popular hits and overlooked series. Browse curated feeds, se
 
 ## V2 screenshots
 
-| Home | Explore | Updates |
-| :---: | :---: | :---: |
-| <img src="./docs/assets/aeon-v2-home.webp" width="225" alt="Home with the Top Fan Picks Showcase"> | <img src="./docs/assets/aeon-v2-explore.webp" width="225" alt="Explore with Discover by Popularity"> | <img src="./docs/assets/aeon-v2-updates.webp" width="225" alt="Status changes in Updates"> |
+<p align="center"><img src="./docs/assets/aeon-v2-explore.webp" width="360" alt="Explore with Discover by Popularity"><br>Explore</p>
 
-| Ranked feed | Series details | Cover viewer |
-| :---: | :---: | :---: |
-| <img src="./docs/assets/aeon-v2-feed.webp" width="225" alt="Underground ranked feed in a three-column grid"> | <img src="./docs/assets/aeon-v2-details.webp" width="225" alt="The Stellar Swordmaster details, fan response and reading links"> | <img src="./docs/assets/aeon-v2-cover.webp" width="225" alt="Full-screen cover preview with Include title and Save"> |
+<p align="center"><img src="./docs/assets/aeon-v2-updates.webp" width="320" alt="Status changes in Updates"><br>Status Updates</p>
 
-<details>
-<summary>App settings</summary>
+<p align="center"><img src="./docs/assets/aeon-v2-feed.webp" width="360" alt="Underground ranked feed in a three-column grid"><br>Ranked Feed</p>
 
-<img src="./docs/assets/aeon-v2-settings.webp" width="300" alt="Appearance, installation and backup settings">
+<p align="center"><img src="./docs/assets/aeon-v2-details.webp" width="300" alt="The Stellar Swordmaster details, fan response and reading links"><br>Series Details</p>
 
-</details>
+<p align="center"><img src="./docs/assets/aeon-v2-cover.webp" width="320" alt="Full-screen cover preview with Include title and Save"><br>Cover Viewer</p>
+
+<p align="center"><img src="./docs/assets/aeon-v2-settings.webp" width="360" alt="Appearance, installation and backup settings"><br>App Settings</p>
 
 ## Data and settings
 
