@@ -4,6 +4,8 @@
 
 <p align="center"><strong>Discover Manhwa Through Focused Feeds</strong><br>Use Fan Rank to see which series stand out and decide what to read next.</p>
 
+<p align="center"><strong>V2 Preview</strong><br><a href="https://zerodox9000-eng.github.io/aeon-v2/">Open Aeon V2 Preview</a></p>
+
 <p align="center">
   <a href="https://zerodox9000-eng.github.io/Manhwa_pwa/"><img src="https://img.shields.io/badge/Open%20App-00a9bd?style=flat-square" alt="Open app"></a>
   <a href="https://github.com/zerodox9000-eng/Manhwa_pwa"><img src="https://img.shields.io/badge/Source-20232a?style=flat-square&logo=github&logoColor=white" alt="Source code"></a>
